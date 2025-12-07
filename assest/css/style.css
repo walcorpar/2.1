@@ -1,0 +1,82 @@
+.body {
+    padding: 0;
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+.boxes {
+    display: flex;
+    min-height: 100vh;
+}
+
+/* Columna Izquierda: Contactos */
+menu {
+    display: flex;
+    flex: 0 0 350px;    
+    flex-direction: column;
+}
+
+.banner {
+    display: flex;
+    justify-items: center;
+    justify-content:space-between;
+    width: 100%;
+    padding: 15px 10px;
+}
+
+.banner, .chat-item {
+    display: flex; 
+    align-items: center; /* Centra los elementos verticalmente (imagen, texto, íconos) */
+    justify-content: space-between; /* REQ 6: Separa la información y los íconos */
+    width: 100%;
+    padding: 10px 5px; /* Pequeño padding interno */
+}
+
+.txt {
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1; 
+    margin-left: 10px;
+}
+
+.banner img, .chat-item img {
+    border-radius: 100px;
+    width: 70px; /* Reducción de tamaño para que quepan */
+    height: 70px; 
+}
+
+.icon {
+    display: flex; /* CLAVE: Activa Flex para los íconos */
+    gap: 20px; /* Separa los dos íconos entre sí */
+}
+
+/* REQ 5: Centrar el botón con Flex */
+.nuevo-chat-container {
+    display: flex;
+    justify-content: center; /* Centra el botón horizontalmente */
+    padding: 10px 0;
+}
+
+.boton {
+    border: none;
+    border-radius: 10px;
+    background-color: hsl(271, 42%, 69%);
+    color: white;
+    cursor: pointer;
+}
+
+/* Columna Derecha: Sección Principal */
+.box1 {
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color:black;
+    background-color: whitesmoke;
+
+}
+
+.box1 img{
+    width: 30vh;
+    height: 30vh;
+}

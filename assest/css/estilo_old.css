@@ -1,0 +1,72 @@
+body{
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    display: flex;
+   padding: 0;
+   margin: 0;
+}
+.boxes{
+    display: flex;
+}
+
+.maria{
+ display: flex; 
+flex: content;
+justify-content: space-between;
+align-content: end;
+width: 100%;
+
+
+color: rgb(95, 91, 91);
+
+}
+.maria img{
+border-radius: 100px;
+width: 100px;
+height: 100px;
+}
+.txt{
+    flex-direction: column;
+   
+   
+
+}
+
+.icon{
+    gap: 40px;
+}
+
+h2{
+    text-align: center;
+    padding: 20px;
+    justify-content: center;
+    color: rgb(32, 31, 31);
+  }
+  .boton{
+    border-bottom: 1px solid;
+    border-radius: 10px;
+    align-content: center;
+    background-color: hsl(271, 42%, 69%);
+  }
+  
+
+.box1{
+    padding: 100px;
+    text-align: center;
+    image-orientation: center;
+    align-content: center;
+    align-items: center;
+    color:black;
+    width: 55%;
+    min-height: 100%;
+    background-color: rgba(252, 249, 249, 0.993);
+}
+
+.box1 img{
+   
+      justify-content:center;
+      width: 30vh;
+      height: 30vh;
+}
+
+
+
